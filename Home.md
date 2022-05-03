@@ -5,4 +5,4 @@ Hola mundo
 
 
 ### para mas informacion 
-Escribame aqui
+[Escribame aqui](Contacto)
